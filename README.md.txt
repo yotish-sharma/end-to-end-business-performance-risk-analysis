@@ -18,8 +18,7 @@ The project follows a strict, production-style workflow:
 1. Raw data ingestion with real-world inconsistencies
 2. Data cleaning and validation
 3. Analytical calculations and risk checks
-4. SQL-based business querying
-5. Executive dashboarding and reporting
+4. Executive dashboarding and reporting
 
 ## Data Cleaning & Validation
 Key data preparation steps include:
@@ -34,13 +33,6 @@ Python is used for:
 - Flagging revenue and expense anomalies
 - Identifying negative profit and risk patterns
 - Ensuring analytical correctness before reporting
-
-## SQL Business Analysis
-Structured SQL queries are used to:
-- Analyze performance by department and region
-- Identify high-risk and underperforming segments
-- Support management-level business questions
-- Enable scalable, repeatable analysis
 
 ## Business Insights
 Key insights generated include:
@@ -64,7 +56,6 @@ Based on the analysis, recommendations focus on:
 ## Tools & Technologies
 - Excel
 - Python (pandas, numpy)
-- SQL
 - Power BI
 
 ## Why This Project Matters
